@@ -3,7 +3,7 @@
   "features" : [
     {
       "type" : "Feature", 
-      "id" : 23, 
+      "id" : 9, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -9038,8 +9038,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 1659094375.975, 
         "FEATURE_LENGTH_M" : 559838.8906, 
-        "OBJECTID" : 23, 
-        "GlobalID" : "f96e5839-4c41-4066-be04-65033b6f4936", 
+        "OBJECTID" : 9, 
+        "GlobalID" : "7b214c13-ffed-4a33-a5ec-1ad05ed48394", 
         "Shape__Area" : 4221649434.703125, 
         "Shape__Length" : 892632.84950050164, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=C40983"
@@ -9047,7 +9047,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 46, 
+      "id" : 91, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -10003,8 +10003,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 64536405.3351, 
         "FEATURE_LENGTH_M" : 56700.6153, 
-        "OBJECTID" : 46, 
-        "GlobalID" : "9f3f96d8-b656-4e7b-a148-3bfca8f97f73", 
+        "OBJECTID" : 91, 
+        "GlobalID" : "b69354cf-1d11-40ec-97ea-b51fa0bac12c", 
         "Shape__Area" : 175158221.171875, 
         "Shape__Length" : 93423.983679554323, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=C50929"
@@ -10012,7 +10012,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 97, 
+      "id" : 113, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -10104,8 +10104,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 416258.3221, 
         "FEATURE_LENGTH_M" : 2782.6063, 
-        "OBJECTID" : 97, 
-        "GlobalID" : "c886a2ae-56fc-4e8b-aa17-d1e475e3ac46", 
+        "OBJECTID" : 113, 
+        "GlobalID" : "688843d2-bb44-44a4-836e-f1c2f15f70f4", 
         "Shape__Area" : 1468536.640625, 
         "Shape__Length" : 5226.587742987319, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=G92299"
@@ -10113,7 +10113,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 210, 
+      "id" : 164, 
       "geometry" : 
       {
         "type" : "MultiPolygon", 
@@ -12070,8 +12070,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 37726251.2963, 
         "FEATURE_LENGTH_M" : 44490.039, 
-        "OBJECTID" : 210, 
-        "GlobalID" : "55da512c-d7c2-4484-b13e-4fb2b7e29961", 
+        "OBJECTID" : 164, 
+        "GlobalID" : "fa7a4b02-9fba-44ab-a529-921c1d27e10b", 
         "Shape__Area" : 92189903.0390625, 
         "Shape__Length" : 69554.858504629679, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=V30941"
@@ -12079,7 +12079,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 211, 
+      "id" : 165, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -12345,8 +12345,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 3372252.2907, 
         "FEATURE_LENGTH_M" : 9795.7324, 
-        "OBJECTID" : 211, 
-        "GlobalID" : "d2b5eb3e-d9df-4834-acee-0d191b0ac2f9", 
+        "OBJECTID" : 165, 
+        "GlobalID" : "c976f9d2-3d44-4968-8915-e7c77640d36c", 
         "Shape__Area" : 7671550.296875, 
         "Shape__Length" : 14767.38345824524, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=V62262"
@@ -12354,7 +12354,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 262, 
+      "id" : 202, 
       "geometry" : 
       {
         "type" : "MultiPolygon", 
@@ -22924,8 +22924,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 697054780.1987, 
         "FEATURE_LENGTH_M" : 462029.6077, 
-        "OBJECTID" : 262, 
-        "GlobalID" : "887bec6d-4ace-433d-b594-24ad29f5e38c", 
+        "OBJECTID" : 202, 
+        "GlobalID" : "18ff7d15-7179-412a-adb7-91ea8b3725ca", 
         "Shape__Area" : 1677184292.984375, 
         "Shape__Length" : 717057.20365671546, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=V10755"
@@ -22933,7 +22933,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 294, 
+      "id" : 232, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -23296,8 +23296,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 25471.918, 
         "FEATURE_LENGTH_M" : 957.6671, 
-        "OBJECTID" : 294, 
-        "GlobalID" : "d3e831e9-27da-4511-b7f6-d531e0b10dec", 
+        "OBJECTID" : 232, 
+        "GlobalID" : "e1b61ee8-c324-4330-a9d0-cd8e924c39b0", 
         "Shape__Area" : 60781.3125, 
         "Shape__Length" : 1479.7702724515639, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=N12339"
@@ -23305,7 +23305,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 303, 
+      "id" : 267, 
       "geometry" : 
       {
         "type" : "MultiPolygon", 
@@ -25670,8 +25670,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 95436243.5021, 
         "FEATURE_LENGTH_M" : 102218.2627, 
-        "OBJECTID" : 303, 
-        "GlobalID" : "3cdf3348-097d-4e88-935e-bc3e4454455e", 
+        "OBJECTID" : 267, 
+        "GlobalID" : "b934c3cb-87bd-418a-bd64-8bbe39784428", 
         "Shape__Area" : 229594015.9296875, 
         "Shape__Length" : 158586.52689374867, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=V10742"
