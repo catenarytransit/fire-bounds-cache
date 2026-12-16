@@ -3,7 +3,7 @@
   "features" : [
     {
       "type" : "Feature", 
-      "id" : 19, 
+      "id" : 166, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -95,8 +95,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 416258.3221, 
         "FEATURE_LENGTH_M" : 2782.6063, 
-        "OBJECTID" : 19, 
-        "GlobalID" : "132ba2dd-89d8-47da-ac3a-e25bada40e87", 
+        "OBJECTID" : 166, 
+        "GlobalID" : "d625aef1-0e61-4964-ac97-01fd2025465f", 
         "Shape__Area" : 1468536.640625, 
         "Shape__Length" : 5226.587742987319, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=G92299"
@@ -104,7 +104,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 30, 
+      "id" : 169, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -9139,8 +9139,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 1659094375.975, 
         "FEATURE_LENGTH_M" : 559838.8906, 
-        "OBJECTID" : 30, 
-        "GlobalID" : "8c792e00-137c-441f-b997-e30ea0d7b5e0", 
+        "OBJECTID" : 169, 
+        "GlobalID" : "63bbcbfa-01aa-421a-b8d8-0584cca41576", 
         "Shape__Area" : 4221649434.703125, 
         "Shape__Length" : 892632.84950050164, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=C40983"
@@ -9148,7 +9148,7 @@
     }, 
     {
       "type" : "Feature", 
-      "id" : 185, 
+      "id" : 229, 
       "geometry" : 
       {
         "type" : "Polygon", 
@@ -9511,8 +9511,8 @@
         "FEATURE_CODE" : "JA70003000", 
         "FEATURE_AREA_SQM" : 25471.918, 
         "FEATURE_LENGTH_M" : 957.6671, 
-        "OBJECTID" : 185, 
-        "GlobalID" : "59701746-aada-4ccf-a936-a9313d5cd931", 
+        "OBJECTID" : 229, 
+        "GlobalID" : "99574dcd-185e-40ce-b1c6-3666277d08e2", 
         "Shape__Area" : 60781.3125, 
         "Shape__Length" : 1479.7702724515639, 
         "FIRE_URL" : "https://wildfiresituation.nrs.gov.bc.ca/incidents?fireYear=2026&incidentNumber=N12339"
