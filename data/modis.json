@@ -23,7 +23,7 @@
         "FRP" : 31.94, 
         "ACQ_DATE" : 1797736440000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -49,7 +49,7 @@
         "FRP" : 18.02, 
         "ACQ_DATE" : 1797736440000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -75,7 +75,7 @@
         "FRP" : 15.67, 
         "ACQ_DATE" : 1797736440000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -101,7 +101,7 @@
         "FRP" : 12.02, 
         "ACQ_DATE" : 1797736620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -127,7 +127,7 @@
         "FRP" : 24.12, 
         "ACQ_DATE" : 1797736080000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -153,7 +153,7 @@
         "FRP" : 18.87, 
         "ACQ_DATE" : 1797736080000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -179,7 +179,7 @@
         "FRP" : 28.82, 
         "ACQ_DATE" : 1797736080000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -205,7 +205,7 @@
         "FRP" : 12.04, 
         "ACQ_DATE" : 1797736620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -231,7 +231,7 @@
         "FRP" : 31.57, 
         "ACQ_DATE" : 1797736080000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 23, 
+        "HOURS_OLD" : 24, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -335,7 +335,7 @@
         "FRP" : 340.92, 
         "ACQ_DATE" : 1797745020000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 21, 
+        "HOURS_OLD" : 22, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -361,7 +361,7 @@
         "FRP" : 93.67, 
         "ACQ_DATE" : 1797745020000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 21, 
+        "HOURS_OLD" : 22, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -387,7 +387,7 @@
         "FRP" : 286.06, 
         "ACQ_DATE" : 1797745020000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 21, 
+        "HOURS_OLD" : 22, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -413,7 +413,7 @@
         "FRP" : 21.67, 
         "ACQ_DATE" : 1797748620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 20, 
+        "HOURS_OLD" : 21, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -439,7 +439,7 @@
         "FRP" : 18.22, 
         "ACQ_DATE" : 1797748620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 20, 
+        "HOURS_OLD" : 21, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -465,7 +465,7 @@
         "FRP" : 50.89, 
         "ACQ_DATE" : 1797752100000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -491,7 +491,7 @@
         "FRP" : 57.38, 
         "ACQ_DATE" : 1797751200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -517,7 +517,7 @@
         "FRP" : 110.52, 
         "ACQ_DATE" : 1797751200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -543,7 +543,7 @@
         "FRP" : 40.47, 
         "ACQ_DATE" : 1797751200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -569,7 +569,7 @@
         "FRP" : 116.87, 
         "ACQ_DATE" : 1797751200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -595,7 +595,7 @@
         "FRP" : 14.11, 
         "ACQ_DATE" : 1797750960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -621,7 +621,7 @@
         "FRP" : 13.28, 
         "ACQ_DATE" : 1797750960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -647,7 +647,7 @@
         "FRP" : 20.22, 
         "ACQ_DATE" : 1797750960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -673,7 +673,7 @@
         "FRP" : 28.29, 
         "ACQ_DATE" : 1797750960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -699,7 +699,7 @@
         "FRP" : 20.01, 
         "ACQ_DATE" : 1797750960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -725,7 +725,7 @@
         "FRP" : 46.32, 
         "ACQ_DATE" : 1797750960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -751,7 +751,7 @@
         "FRP" : 46.24, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -777,7 +777,7 @@
         "FRP" : 35.85, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -803,7 +803,7 @@
         "FRP" : 33.65, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -829,7 +829,7 @@
         "FRP" : 44.36, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -855,7 +855,7 @@
         "FRP" : 75.19, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -881,7 +881,7 @@
         "FRP" : 68.33, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -907,7 +907,7 @@
         "FRP" : 28.03, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -933,7 +933,7 @@
         "FRP" : 32.19, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -959,7 +959,7 @@
         "FRP" : 72.19, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -985,7 +985,7 @@
         "FRP" : 105.54, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1011,7 +1011,7 @@
         "FRP" : 99.12, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1037,7 +1037,7 @@
         "FRP" : 58.84, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1063,7 +1063,7 @@
         "FRP" : 20.98, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1089,7 +1089,7 @@
         "FRP" : 73.22, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1115,7 +1115,7 @@
         "FRP" : 35.57, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1141,7 +1141,7 @@
         "FRP" : 66.23, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1167,7 +1167,7 @@
         "FRP" : 139.21, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1193,7 +1193,7 @@
         "FRP" : 53.41, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1219,7 +1219,7 @@
         "FRP" : 31.25, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1245,7 +1245,7 @@
         "FRP" : 39.02, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1271,7 +1271,7 @@
         "FRP" : 105.9, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1297,7 +1297,7 @@
         "FRP" : 50.72, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1323,7 +1323,7 @@
         "FRP" : 33.93, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1349,7 +1349,7 @@
         "FRP" : 79.12, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1375,7 +1375,7 @@
         "FRP" : 51.39, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1401,7 +1401,7 @@
         "FRP" : 75.85, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1427,7 +1427,7 @@
         "FRP" : 76.04, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1453,7 +1453,7 @@
         "FRP" : 67.45, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1479,7 +1479,7 @@
         "FRP" : 223.54, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1505,7 +1505,7 @@
         "FRP" : 108.39, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1531,7 +1531,7 @@
         "FRP" : 84.04, 
         "ACQ_DATE" : 1797751080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1557,7 +1557,7 @@
         "FRP" : 33.02, 
         "ACQ_DATE" : 1797751200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1583,7 +1583,7 @@
         "FRP" : 33.39, 
         "ACQ_DATE" : 1797751200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1609,7 +1609,7 @@
         "FRP" : 9.66, 
         "ACQ_DATE" : 1797751560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1635,7 +1635,7 @@
         "FRP" : 11.37, 
         "ACQ_DATE" : 1797751680000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1661,7 +1661,7 @@
         "FRP" : 34.47, 
         "ACQ_DATE" : 1797751680000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1687,7 +1687,7 @@
         "FRP" : 40.92, 
         "ACQ_DATE" : 1797752100000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 19, 
+        "HOURS_OLD" : 20, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1713,7 +1713,7 @@
         "FRP" : 16.2, 
         "ACQ_DATE" : 1797754620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1739,7 +1739,7 @@
         "FRP" : 9.95, 
         "ACQ_DATE" : 1797754140000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1765,7 +1765,7 @@
         "FRP" : 209.83, 
         "ACQ_DATE" : 1797754620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1791,7 +1791,7 @@
         "FRP" : 108.7, 
         "ACQ_DATE" : 1797754620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1817,7 +1817,7 @@
         "FRP" : 80.54, 
         "ACQ_DATE" : 1797754620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1843,7 +1843,7 @@
         "FRP" : 39.47, 
         "ACQ_DATE" : 1797754620000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1869,7 +1869,7 @@
         "FRP" : 41.64, 
         "ACQ_DATE" : 1797754800000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1895,7 +1895,7 @@
         "FRP" : 29, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1921,7 +1921,7 @@
         "FRP" : 17.46, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1947,7 +1947,7 @@
         "FRP" : 25.76, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1973,7 +1973,7 @@
         "FRP" : 6.9, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -1999,7 +1999,7 @@
         "FRP" : 13.64, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2025,7 +2025,7 @@
         "FRP" : 9.79, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2051,7 +2051,7 @@
         "FRP" : 23.61, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2077,7 +2077,7 @@
         "FRP" : 7.25, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2103,7 +2103,7 @@
         "FRP" : 24.95, 
         "ACQ_DATE" : 1797754260000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 18, 
+        "HOURS_OLD" : 19, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2129,7 +2129,7 @@
         "FRP" : 33.51, 
         "ACQ_DATE" : 1797757440000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2181,7 +2181,7 @@
         "FRP" : 41.76, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2207,7 +2207,7 @@
         "FRP" : 55.73, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2233,7 +2233,7 @@
         "FRP" : 12.82, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2285,7 +2285,7 @@
         "FRP" : 41.14, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2363,7 +2363,7 @@
         "FRP" : 15.13, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2389,7 +2389,7 @@
         "FRP" : 32.11, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2415,7 +2415,7 @@
         "FRP" : 71.33, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2441,7 +2441,7 @@
         "FRP" : 44.57, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2467,7 +2467,7 @@
         "FRP" : 58.22, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2493,7 +2493,7 @@
         "FRP" : 46.52, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2519,7 +2519,7 @@
         "FRP" : 9.45, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2545,7 +2545,7 @@
         "FRP" : 10.66, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2571,7 +2571,7 @@
         "FRP" : 8.79, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2597,7 +2597,7 @@
         "FRP" : 13.72, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2623,7 +2623,7 @@
         "FRP" : 45.47, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2649,7 +2649,7 @@
         "FRP" : 21.43, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2675,7 +2675,7 @@
         "FRP" : 10.03, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2701,7 +2701,7 @@
         "FRP" : 23.12, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2727,7 +2727,7 @@
         "FRP" : 71.07, 
         "ACQ_DATE" : 1797757560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2753,7 +2753,7 @@
         "FRP" : 21.27, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2779,7 +2779,7 @@
         "FRP" : 12.31, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2805,7 +2805,7 @@
         "FRP" : 13.99, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2831,7 +2831,7 @@
         "FRP" : 8.14, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2857,7 +2857,7 @@
         "FRP" : 9.29, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2883,7 +2883,7 @@
         "FRP" : 11.86, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2909,7 +2909,7 @@
         "FRP" : 13.47, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2935,7 +2935,7 @@
         "FRP" : 16.44, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2961,7 +2961,7 @@
         "FRP" : 27.32, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -2987,7 +2987,7 @@
         "FRP" : 53.11, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3013,7 +3013,7 @@
         "FRP" : 16.58, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3039,7 +3039,7 @@
         "FRP" : 18.72, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3065,7 +3065,7 @@
         "FRP" : 8.88, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3091,7 +3091,7 @@
         "FRP" : 14.86, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3299,7 +3299,7 @@
         "FRP" : 9.57, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3325,7 +3325,7 @@
         "FRP" : 53.19, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3351,7 +3351,7 @@
         "FRP" : 18.35, 
         "ACQ_DATE" : 1797757740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3377,7 +3377,7 @@
         "FRP" : 53.23, 
         "ACQ_DATE" : 1797757860000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 17, 
+        "HOURS_OLD" : 18, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3793,7 +3793,7 @@
         "FRP" : 130.91, 
         "ACQ_DATE" : 1797768840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3819,7 +3819,7 @@
         "FRP" : 72.35, 
         "ACQ_DATE" : 1797768840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3845,7 +3845,7 @@
         "FRP" : 64.27, 
         "ACQ_DATE" : 1797768960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3871,7 +3871,7 @@
         "FRP" : 152.56, 
         "ACQ_DATE" : 1797768960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3897,7 +3897,7 @@
         "FRP" : 44.04, 
         "ACQ_DATE" : 1797768960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3923,7 +3923,7 @@
         "FRP" : 18.72, 
         "ACQ_DATE" : 1797769620000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3949,7 +3949,7 @@
         "FRP" : 39.55, 
         "ACQ_DATE" : 1797769620000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -3975,7 +3975,7 @@
         "FRP" : 13.67, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4001,7 +4001,7 @@
         "FRP" : 12.61, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4027,7 +4027,7 @@
         "FRP" : 15.77, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4053,7 +4053,7 @@
         "FRP" : 22.87, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4079,7 +4079,7 @@
         "FRP" : 23.02, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4105,7 +4105,7 @@
         "FRP" : 48.29, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4131,7 +4131,7 @@
         "FRP" : 25.05, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4157,7 +4157,7 @@
         "FRP" : 12.22, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4183,7 +4183,7 @@
         "FRP" : 16.99, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4209,7 +4209,7 @@
         "FRP" : 18.61, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4235,7 +4235,7 @@
         "FRP" : 46.76, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4261,7 +4261,7 @@
         "FRP" : 20.18, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4287,7 +4287,7 @@
         "FRP" : 50.24, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4313,7 +4313,7 @@
         "FRP" : 17.82, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4339,7 +4339,7 @@
         "FRP" : 35.71, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4365,7 +4365,7 @@
         "FRP" : 26.41, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4391,7 +4391,7 @@
         "FRP" : 42.67, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4417,7 +4417,7 @@
         "FRP" : 19.78, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4443,7 +4443,7 @@
         "FRP" : 44.74, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4469,7 +4469,7 @@
         "FRP" : 29.25, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4495,7 +4495,7 @@
         "FRP" : 21.93, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4521,7 +4521,7 @@
         "FRP" : 33.41, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4547,7 +4547,7 @@
         "FRP" : 41.67, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4573,7 +4573,7 @@
         "FRP" : 12.57, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4599,7 +4599,7 @@
         "FRP" : 35.61, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4625,7 +4625,7 @@
         "FRP" : 16.1, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4651,7 +4651,7 @@
         "FRP" : 17, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4677,7 +4677,7 @@
         "FRP" : 18.29, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4703,7 +4703,7 @@
         "FRP" : 15.2, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4729,7 +4729,7 @@
         "FRP" : 15.53, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4755,7 +4755,7 @@
         "FRP" : 19.58, 
         "ACQ_DATE" : 1797769740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 14, 
+        "HOURS_OLD" : 15, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -4781,7 +4781,7 @@
         "FRP" : 15.22, 
         "ACQ_DATE" : 1797775740000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 12, 
+        "HOURS_OLD" : 13, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38165,7 +38165,7 @@
         "FRP" : 275.1, 
         "ACQ_DATE" : 1797780600000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38191,7 +38191,7 @@
         "FRP" : 39.09, 
         "ACQ_DATE" : 1797777660000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 12, 
+        "HOURS_OLD" : 13, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38217,7 +38217,7 @@
         "FRP" : 38.62, 
         "ACQ_DATE" : 1797777660000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 12, 
+        "HOURS_OLD" : 13, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38243,7 +38243,7 @@
         "FRP" : 79.86, 
         "ACQ_DATE" : 1797780600000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38269,7 +38269,7 @@
         "FRP" : 38.44, 
         "ACQ_DATE" : 1797780780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38295,7 +38295,7 @@
         "FRP" : 23.46, 
         "ACQ_DATE" : 1797777660000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 12, 
+        "HOURS_OLD" : 13, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38321,7 +38321,7 @@
         "FRP" : 26.5, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38347,7 +38347,7 @@
         "FRP" : 29.94, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38373,7 +38373,7 @@
         "FRP" : 22.56, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38399,7 +38399,7 @@
         "FRP" : 12.68, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38425,7 +38425,7 @@
         "FRP" : 22.4, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38451,7 +38451,7 @@
         "FRP" : 18.7, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38477,7 +38477,7 @@
         "FRP" : 23.19, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38503,7 +38503,7 @@
         "FRP" : 22.67, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38529,7 +38529,7 @@
         "FRP" : 8.91, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38555,7 +38555,7 @@
         "FRP" : 23.7, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38581,7 +38581,7 @@
         "FRP" : 11.53, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38607,7 +38607,7 @@
         "FRP" : 29.68, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38633,7 +38633,7 @@
         "FRP" : 18.66, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38659,7 +38659,7 @@
         "FRP" : 29.5, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38685,7 +38685,7 @@
         "FRP" : 10.59, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38711,7 +38711,7 @@
         "FRP" : 30.08, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38737,7 +38737,7 @@
         "FRP" : 14.6, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38763,7 +38763,7 @@
         "FRP" : 55.75, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38789,7 +38789,7 @@
         "FRP" : 39.02, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38815,7 +38815,7 @@
         "FRP" : 41.16, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38841,7 +38841,7 @@
         "FRP" : 14.49, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38867,7 +38867,7 @@
         "FRP" : 14.57, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38893,7 +38893,7 @@
         "FRP" : 13.25, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38919,7 +38919,7 @@
         "FRP" : 21.94, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38945,7 +38945,7 @@
         "FRP" : 71.52, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38971,7 +38971,7 @@
         "FRP" : 15.67, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -38997,7 +38997,7 @@
         "FRP" : 25.95, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39023,7 +39023,7 @@
         "FRP" : 11.49, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39049,7 +39049,7 @@
         "FRP" : 17.89, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39075,7 +39075,7 @@
         "FRP" : 9.31, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39101,7 +39101,7 @@
         "FRP" : 14.44, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39127,7 +39127,7 @@
         "FRP" : 20.08, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39153,7 +39153,7 @@
         "FRP" : 36.66, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39179,7 +39179,7 @@
         "FRP" : 28.4, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39205,7 +39205,7 @@
         "FRP" : 10.17, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39231,7 +39231,7 @@
         "FRP" : 16.94, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39257,7 +39257,7 @@
         "FRP" : 60.13, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39283,7 +39283,7 @@
         "FRP" : 26.11, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39309,7 +39309,7 @@
         "FRP" : 20.15, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39335,7 +39335,7 @@
         "FRP" : 36.27, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39361,7 +39361,7 @@
         "FRP" : 11.38, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39387,7 +39387,7 @@
         "FRP" : 13.92, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39413,7 +39413,7 @@
         "FRP" : 11, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39439,7 +39439,7 @@
         "FRP" : 58.06, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39465,7 +39465,7 @@
         "FRP" : 68.93, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39491,7 +39491,7 @@
         "FRP" : 26.39, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39517,7 +39517,7 @@
         "FRP" : 10.54, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39543,7 +39543,7 @@
         "FRP" : 15.73, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39569,7 +39569,7 @@
         "FRP" : 34.24, 
         "ACQ_DATE" : 1797781020000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39595,7 +39595,7 @@
         "FRP" : 14.63, 
         "ACQ_DATE" : 1797781020000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39621,7 +39621,7 @@
         "FRP" : 61.86, 
         "ACQ_DATE" : 1797781020000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39647,7 +39647,7 @@
         "FRP" : 48.51, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39673,7 +39673,7 @@
         "FRP" : 18.26, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39699,7 +39699,7 @@
         "FRP" : 25.71, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39725,7 +39725,7 @@
         "FRP" : 13.96, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39751,7 +39751,7 @@
         "FRP" : 17.15, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39777,7 +39777,7 @@
         "FRP" : 25.12, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39803,7 +39803,7 @@
         "FRP" : 15.02, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39829,7 +39829,7 @@
         "FRP" : 16.1, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39855,7 +39855,7 @@
         "FRP" : 42.75, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39881,7 +39881,7 @@
         "FRP" : 19.76, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39907,7 +39907,7 @@
         "FRP" : 19.29, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39933,7 +39933,7 @@
         "FRP" : 16.31, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39959,7 +39959,7 @@
         "FRP" : 156.54, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -39985,7 +39985,7 @@
         "FRP" : 120.06, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40011,7 +40011,7 @@
         "FRP" : 31.97, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40037,7 +40037,7 @@
         "FRP" : 11.44, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40063,7 +40063,7 @@
         "FRP" : 20.26, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40089,7 +40089,7 @@
         "FRP" : 34.86, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40115,7 +40115,7 @@
         "FRP" : 30.29, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40141,7 +40141,7 @@
         "FRP" : 46.26, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40167,7 +40167,7 @@
         "FRP" : 23.37, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40193,7 +40193,7 @@
         "FRP" : 136.76, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40219,7 +40219,7 @@
         "FRP" : 21.02, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40245,7 +40245,7 @@
         "FRP" : 26.44, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40271,7 +40271,7 @@
         "FRP" : 19.74, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40297,7 +40297,7 @@
         "FRP" : 12.12, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40323,7 +40323,7 @@
         "FRP" : 30.68, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40349,7 +40349,7 @@
         "FRP" : 21.21, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40375,7 +40375,7 @@
         "FRP" : 22.26, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40401,7 +40401,7 @@
         "FRP" : 19.1, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40427,7 +40427,7 @@
         "FRP" : 19.24, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40453,7 +40453,7 @@
         "FRP" : 23.49, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40479,7 +40479,7 @@
         "FRP" : 14.7, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40505,7 +40505,7 @@
         "FRP" : 58.03, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40531,7 +40531,7 @@
         "FRP" : 17.58, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40557,7 +40557,7 @@
         "FRP" : 49, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40583,7 +40583,7 @@
         "FRP" : 10.99, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40609,7 +40609,7 @@
         "FRP" : 19.54, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40635,7 +40635,7 @@
         "FRP" : 39.74, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40661,7 +40661,7 @@
         "FRP" : 26.83, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40687,7 +40687,7 @@
         "FRP" : 60.07, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40713,7 +40713,7 @@
         "FRP" : 19.35, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40739,7 +40739,7 @@
         "FRP" : 26.52, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40765,7 +40765,7 @@
         "FRP" : 21.07, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40791,7 +40791,7 @@
         "FRP" : 169.27, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40817,7 +40817,7 @@
         "FRP" : 32.47, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40843,7 +40843,7 @@
         "FRP" : 54.32, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40869,7 +40869,7 @@
         "FRP" : 21.81, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40895,7 +40895,7 @@
         "FRP" : 40.56, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40921,7 +40921,7 @@
         "FRP" : 13.6, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40947,7 +40947,7 @@
         "FRP" : 12.42, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40973,7 +40973,7 @@
         "FRP" : 33.73, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -40999,7 +40999,7 @@
         "FRP" : 13.7, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41025,7 +41025,7 @@
         "FRP" : 13.47, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41051,7 +41051,7 @@
         "FRP" : 26.31, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41077,7 +41077,7 @@
         "FRP" : 16.84, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41103,7 +41103,7 @@
         "FRP" : 23.54, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41129,7 +41129,7 @@
         "FRP" : 18.6, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41155,7 +41155,7 @@
         "FRP" : 18.34, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41181,7 +41181,7 @@
         "FRP" : 16.66, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41207,7 +41207,7 @@
         "FRP" : 15.24, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41233,7 +41233,7 @@
         "FRP" : 20.69, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41259,7 +41259,7 @@
         "FRP" : 14.77, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41285,7 +41285,7 @@
         "FRP" : 15.72, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41311,7 +41311,7 @@
         "FRP" : 49.79, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41337,7 +41337,7 @@
         "FRP" : 27.35, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41363,7 +41363,7 @@
         "FRP" : 15.73, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41389,7 +41389,7 @@
         "FRP" : 12.08, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41415,7 +41415,7 @@
         "FRP" : 15.53, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41441,7 +41441,7 @@
         "FRP" : 18.18, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41467,7 +41467,7 @@
         "FRP" : 12.96, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41493,7 +41493,7 @@
         "FRP" : 15.25, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41519,7 +41519,7 @@
         "FRP" : 16.13, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41545,7 +41545,7 @@
         "FRP" : 15.84, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41571,7 +41571,7 @@
         "FRP" : 21.33, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41597,7 +41597,7 @@
         "FRP" : 13.28, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41623,7 +41623,7 @@
         "FRP" : 20.42, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41649,7 +41649,7 @@
         "FRP" : 39.61, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41675,7 +41675,7 @@
         "FRP" : 15.22, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41701,7 +41701,7 @@
         "FRP" : 76.84, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41727,7 +41727,7 @@
         "FRP" : 17.33, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41753,7 +41753,7 @@
         "FRP" : 16.06, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41779,7 +41779,7 @@
         "FRP" : 39.36, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41805,7 +41805,7 @@
         "FRP" : 52.56, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41831,7 +41831,7 @@
         "FRP" : 57.23, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41857,7 +41857,7 @@
         "FRP" : 44.27, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41883,7 +41883,7 @@
         "FRP" : 29.16, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41909,7 +41909,7 @@
         "FRP" : 15.25, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41935,7 +41935,7 @@
         "FRP" : 15.15, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41961,7 +41961,7 @@
         "FRP" : 20.38, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -41987,7 +41987,7 @@
         "FRP" : 18.37, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42013,7 +42013,7 @@
         "FRP" : 26.01, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42039,7 +42039,7 @@
         "FRP" : 22.56, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42065,7 +42065,7 @@
         "FRP" : 18.36, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42091,7 +42091,7 @@
         "FRP" : 32.13, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42117,7 +42117,7 @@
         "FRP" : 18.06, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42143,7 +42143,7 @@
         "FRP" : 29.94, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42169,7 +42169,7 @@
         "FRP" : 12.92, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42195,7 +42195,7 @@
         "FRP" : 18.48, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42221,7 +42221,7 @@
         "FRP" : 25.39, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42247,7 +42247,7 @@
         "FRP" : 33.29, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42273,7 +42273,7 @@
         "FRP" : 323.13, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42299,7 +42299,7 @@
         "FRP" : 243.35, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42325,7 +42325,7 @@
         "FRP" : 40.64, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42351,7 +42351,7 @@
         "FRP" : 15.29, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42377,7 +42377,7 @@
         "FRP" : 22.41, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42403,7 +42403,7 @@
         "FRP" : 76.43, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42429,7 +42429,7 @@
         "FRP" : 85.66, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42455,7 +42455,7 @@
         "FRP" : 29.22, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42481,7 +42481,7 @@
         "FRP" : 62.54, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42507,7 +42507,7 @@
         "FRP" : 35.4, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42533,7 +42533,7 @@
         "FRP" : 73.23, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42559,7 +42559,7 @@
         "FRP" : 408, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42585,7 +42585,7 @@
         "FRP" : 58.87, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42611,7 +42611,7 @@
         "FRP" : 31.91, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42637,7 +42637,7 @@
         "FRP" : 20.11, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42663,7 +42663,7 @@
         "FRP" : 21.91, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42689,7 +42689,7 @@
         "FRP" : 27.38, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42715,7 +42715,7 @@
         "FRP" : 18.5, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42741,7 +42741,7 @@
         "FRP" : 29.59, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42767,7 +42767,7 @@
         "FRP" : 30.2, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42793,7 +42793,7 @@
         "FRP" : 13.3, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42819,7 +42819,7 @@
         "FRP" : 27.82, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42845,7 +42845,7 @@
         "FRP" : 18.37, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42871,7 +42871,7 @@
         "FRP" : 15.06, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42897,7 +42897,7 @@
         "FRP" : 23.1, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42923,7 +42923,7 @@
         "FRP" : 16.82, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42949,7 +42949,7 @@
         "FRP" : 48.45, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -42975,7 +42975,7 @@
         "FRP" : 20.4, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43001,7 +43001,7 @@
         "FRP" : 34.33, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43027,7 +43027,7 @@
         "FRP" : 17.41, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43053,7 +43053,7 @@
         "FRP" : 20.16, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43079,7 +43079,7 @@
         "FRP" : 22.34, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43105,7 +43105,7 @@
         "FRP" : 19.45, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43131,7 +43131,7 @@
         "FRP" : 92.58, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43157,7 +43157,7 @@
         "FRP" : 23.6, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43183,7 +43183,7 @@
         "FRP" : 61.61, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43209,7 +43209,7 @@
         "FRP" : 20.84, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43235,7 +43235,7 @@
         "FRP" : 14.35, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43261,7 +43261,7 @@
         "FRP" : 28.46, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43287,7 +43287,7 @@
         "FRP" : 45.11, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43313,7 +43313,7 @@
         "FRP" : 26.26, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43339,7 +43339,7 @@
         "FRP" : 26.81, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43365,7 +43365,7 @@
         "FRP" : 16.79, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43391,7 +43391,7 @@
         "FRP" : 25.98, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43417,7 +43417,7 @@
         "FRP" : 30.97, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43443,7 +43443,7 @@
         "FRP" : 40.72, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43469,7 +43469,7 @@
         "FRP" : 32.18, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43495,7 +43495,7 @@
         "FRP" : 33.42, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43521,7 +43521,7 @@
         "FRP" : 24.2, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43547,7 +43547,7 @@
         "FRP" : 88.51, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43573,7 +43573,7 @@
         "FRP" : 24.4, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43599,7 +43599,7 @@
         "FRP" : 15.25, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43625,7 +43625,7 @@
         "FRP" : 33.08, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43651,7 +43651,7 @@
         "FRP" : 15.92, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43677,7 +43677,7 @@
         "FRP" : 23.92, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43703,7 +43703,7 @@
         "FRP" : 16.62, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43729,7 +43729,7 @@
         "FRP" : 17.21, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43755,7 +43755,7 @@
         "FRP" : 14.41, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43781,7 +43781,7 @@
         "FRP" : 188.92, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43807,7 +43807,7 @@
         "FRP" : 67.26, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43833,7 +43833,7 @@
         "FRP" : 46.41, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43859,7 +43859,7 @@
         "FRP" : 113.08, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43885,7 +43885,7 @@
         "FRP" : 27.72, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43911,7 +43911,7 @@
         "FRP" : 14.42, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43937,7 +43937,7 @@
         "FRP" : 28.33, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43963,7 +43963,7 @@
         "FRP" : 27.02, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -43989,7 +43989,7 @@
         "FRP" : 12.44, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44015,7 +44015,7 @@
         "FRP" : 22.66, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44041,7 +44041,7 @@
         "FRP" : 28.11, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44067,7 +44067,7 @@
         "FRP" : 33.3, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44093,7 +44093,7 @@
         "FRP" : 13.25, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44119,7 +44119,7 @@
         "FRP" : 37.17, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44145,7 +44145,7 @@
         "FRP" : 15.74, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44171,7 +44171,7 @@
         "FRP" : 29.66, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44197,7 +44197,7 @@
         "FRP" : 21.9, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44223,7 +44223,7 @@
         "FRP" : 18.91, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44249,7 +44249,7 @@
         "FRP" : 21.78, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44275,7 +44275,7 @@
         "FRP" : 50.64, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44301,7 +44301,7 @@
         "FRP" : 96.21, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44327,7 +44327,7 @@
         "FRP" : 56.11, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44353,7 +44353,7 @@
         "FRP" : 22.51, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44379,7 +44379,7 @@
         "FRP" : 23.64, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44405,7 +44405,7 @@
         "FRP" : 65.22, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44431,7 +44431,7 @@
         "FRP" : 55.1, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44457,7 +44457,7 @@
         "FRP" : 22.98, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44483,7 +44483,7 @@
         "FRP" : 19.3, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44509,7 +44509,7 @@
         "FRP" : 76.69, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44535,7 +44535,7 @@
         "FRP" : 24.54, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44561,7 +44561,7 @@
         "FRP" : 39.17, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44587,7 +44587,7 @@
         "FRP" : 18.11, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44613,7 +44613,7 @@
         "FRP" : 41.02, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44639,7 +44639,7 @@
         "FRP" : 23.12, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44665,7 +44665,7 @@
         "FRP" : 23.02, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44691,7 +44691,7 @@
         "FRP" : 23.77, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44717,7 +44717,7 @@
         "FRP" : 22.73, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44743,7 +44743,7 @@
         "FRP" : 17.56, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44769,7 +44769,7 @@
         "FRP" : 31.21, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44795,7 +44795,7 @@
         "FRP" : 12.67, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44821,7 +44821,7 @@
         "FRP" : 14.7, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44847,7 +44847,7 @@
         "FRP" : 29.33, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44873,7 +44873,7 @@
         "FRP" : 46.07, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44899,7 +44899,7 @@
         "FRP" : 14.14, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44925,7 +44925,7 @@
         "FRP" : 168.23, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44951,7 +44951,7 @@
         "FRP" : 100.45, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -44977,7 +44977,7 @@
         "FRP" : 15.65, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45003,7 +45003,7 @@
         "FRP" : 21.03, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45029,7 +45029,7 @@
         "FRP" : 17.13, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45055,7 +45055,7 @@
         "FRP" : 15.58, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45081,7 +45081,7 @@
         "FRP" : 34, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45107,7 +45107,7 @@
         "FRP" : 33.4, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45133,7 +45133,7 @@
         "FRP" : 38.08, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45159,7 +45159,7 @@
         "FRP" : 98.22, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45185,7 +45185,7 @@
         "FRP" : 368.8, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45211,7 +45211,7 @@
         "FRP" : 15.09, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45237,7 +45237,7 @@
         "FRP" : 14.55, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45263,7 +45263,7 @@
         "FRP" : 10.26, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45289,7 +45289,7 @@
         "FRP" : 16.57, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45315,7 +45315,7 @@
         "FRP" : 22.18, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45341,7 +45341,7 @@
         "FRP" : 12.29, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45367,7 +45367,7 @@
         "FRP" : 125.4, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45393,7 +45393,7 @@
         "FRP" : 33.94, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45419,7 +45419,7 @@
         "FRP" : 29.01, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45445,7 +45445,7 @@
         "FRP" : 11.8, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45471,7 +45471,7 @@
         "FRP" : 15.6, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45497,7 +45497,7 @@
         "FRP" : 14.64, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45523,7 +45523,7 @@
         "FRP" : 35.33, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45549,7 +45549,7 @@
         "FRP" : 21.95, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45575,7 +45575,7 @@
         "FRP" : 25.8, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45601,7 +45601,7 @@
         "FRP" : 15.43, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45627,7 +45627,7 @@
         "FRP" : 44.64, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45653,7 +45653,7 @@
         "FRP" : 15.9, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45679,7 +45679,7 @@
         "FRP" : 19, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45705,7 +45705,7 @@
         "FRP" : 65.7, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45731,7 +45731,7 @@
         "FRP" : 22.78, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45757,7 +45757,7 @@
         "FRP" : 14.29, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45783,7 +45783,7 @@
         "FRP" : 14.63, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45809,7 +45809,7 @@
         "FRP" : 14.64, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45835,7 +45835,7 @@
         "FRP" : 43.95, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45861,7 +45861,7 @@
         "FRP" : 12.38, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45887,7 +45887,7 @@
         "FRP" : 64.68, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45913,7 +45913,7 @@
         "FRP" : 24.93, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45939,7 +45939,7 @@
         "FRP" : 13.86, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45965,7 +45965,7 @@
         "FRP" : 16.78, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -45991,7 +45991,7 @@
         "FRP" : 22.59, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46017,7 +46017,7 @@
         "FRP" : 12.73, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46043,7 +46043,7 @@
         "FRP" : 12.88, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46069,7 +46069,7 @@
         "FRP" : 19.12, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46095,7 +46095,7 @@
         "FRP" : 46.62, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46121,7 +46121,7 @@
         "FRP" : 27.32, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46147,7 +46147,7 @@
         "FRP" : 16, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46173,7 +46173,7 @@
         "FRP" : 22.44, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46199,7 +46199,7 @@
         "FRP" : 36.05, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46225,7 +46225,7 @@
         "FRP" : 39.09, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46251,7 +46251,7 @@
         "FRP" : 48.64, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46277,7 +46277,7 @@
         "FRP" : 43.62, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46303,7 +46303,7 @@
         "FRP" : 38.24, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46329,7 +46329,7 @@
         "FRP" : 31.01, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46355,7 +46355,7 @@
         "FRP" : 15.09, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46381,7 +46381,7 @@
         "FRP" : 19.46, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46407,7 +46407,7 @@
         "FRP" : 12.71, 
         "ACQ_DATE" : 1797781140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 11, 
+        "HOURS_OLD" : 12, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46433,7 +46433,7 @@
         "FRP" : 48.54, 
         "ACQ_DATE" : 1797787140000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 9, 
+        "HOURS_OLD" : 10, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46459,7 +46459,7 @@
         "FRP" : 9.06, 
         "ACQ_DATE" : 1797790200000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 8, 
+        "HOURS_OLD" : 9, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46485,7 +46485,7 @@
         "FRP" : 7.9, 
         "ACQ_DATE" : 1797790200000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 8, 
+        "HOURS_OLD" : 9, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46511,7 +46511,7 @@
         "FRP" : 43.84, 
         "ACQ_DATE" : 1797790500000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 8, 
+        "HOURS_OLD" : 9, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46537,7 +46537,7 @@
         "FRP" : 8.57, 
         "ACQ_DATE" : 1797795720000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 7, 
+        "HOURS_OLD" : 8, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -46589,7 +46589,7 @@
         "FRP" : 7.54, 
         "ACQ_DATE" : 1797795720000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 7, 
+        "HOURS_OLD" : 8, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51295,7 +51295,7 @@
         "FRP" : 16.06, 
         "ACQ_DATE" : 1797801360000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 5, 
+        "HOURS_OLD" : 6, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51321,7 +51321,7 @@
         "FRP" : 53.97, 
         "ACQ_DATE" : 1797801360000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 5, 
+        "HOURS_OLD" : 6, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51347,7 +51347,7 @@
         "FRP" : 9.36, 
         "ACQ_DATE" : 1797801360000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 5, 
+        "HOURS_OLD" : 6, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51373,7 +51373,7 @@
         "FRP" : 7.06, 
         "ACQ_DATE" : 1797801480000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 5, 
+        "HOURS_OLD" : 6, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51399,7 +51399,7 @@
         "FRP" : 16.81, 
         "ACQ_DATE" : 1797801480000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 5, 
+        "HOURS_OLD" : 6, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51425,7 +51425,7 @@
         "FRP" : 14.05, 
         "ACQ_DATE" : 1797801480000, 
         "DAYNIGHT" : "N", 
-        "HOURS_OLD" : 5, 
+        "HOURS_OLD" : 6, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51451,7 +51451,7 @@
         "FRP" : 144.19, 
         "ACQ_DATE" : 1797804840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51477,7 +51477,7 @@
         "FRP" : 92.58, 
         "ACQ_DATE" : 1797804840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51503,7 +51503,7 @@
         "FRP" : 208.16, 
         "ACQ_DATE" : 1797804840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51529,7 +51529,7 @@
         "FRP" : 36.32, 
         "ACQ_DATE" : 1797804840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51555,7 +51555,7 @@
         "FRP" : 19.04, 
         "ACQ_DATE" : 1797804840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51581,7 +51581,7 @@
         "FRP" : 11.91, 
         "ACQ_DATE" : 1797804840000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51607,7 +51607,7 @@
         "FRP" : 10.25, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51633,7 +51633,7 @@
         "FRP" : 14, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51659,7 +51659,7 @@
         "FRP" : 11.3, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51685,7 +51685,7 @@
         "FRP" : 15.08, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51711,7 +51711,7 @@
         "FRP" : 13.43, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51737,7 +51737,7 @@
         "FRP" : 13.57, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51763,7 +51763,7 @@
         "FRP" : 9.87, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51789,7 +51789,7 @@
         "FRP" : 8.59, 
         "ACQ_DATE" : 1797804960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51815,7 +51815,7 @@
         "FRP" : 0, 
         "ACQ_DATE" : 1797805440000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51841,7 +51841,7 @@
         "FRP" : 0, 
         "ACQ_DATE" : 1797805440000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51867,7 +51867,7 @@
         "FRP" : 0, 
         "ACQ_DATE" : 1797805440000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51893,7 +51893,7 @@
         "FRP" : 0, 
         "ACQ_DATE" : 1797805440000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51919,7 +51919,7 @@
         "FRP" : 37.87, 
         "ACQ_DATE" : 1797805560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51945,7 +51945,7 @@
         "FRP" : 47.84, 
         "ACQ_DATE" : 1797805320000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51971,7 +51971,7 @@
         "FRP" : 63.62, 
         "ACQ_DATE" : 1797805560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -51997,7 +51997,7 @@
         "FRP" : 61.58, 
         "ACQ_DATE" : 1797805560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52023,7 +52023,7 @@
         "FRP" : 56.58, 
         "ACQ_DATE" : 1797805440000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52049,7 +52049,7 @@
         "FRP" : 42.64, 
         "ACQ_DATE" : 1797805560000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52075,7 +52075,7 @@
         "FRP" : 81.7, 
         "ACQ_DATE" : 1797805440000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 4, 
+        "HOURS_OLD" : 5, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52101,7 +52101,7 @@
         "FRP" : 10.45, 
         "ACQ_DATE" : 1797798420000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52127,7 +52127,7 @@
         "FRP" : 104.32, 
         "ACQ_DATE" : 1797798420000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52153,7 +52153,7 @@
         "FRP" : 124.01, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52179,7 +52179,7 @@
         "FRP" : 28.86, 
         "ACQ_DATE" : 1797798420000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52205,7 +52205,7 @@
         "FRP" : 119.41, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52231,7 +52231,7 @@
         "FRP" : 18.56, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52257,7 +52257,7 @@
         "FRP" : 66.24, 
         "ACQ_DATE" : 1797798540000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52283,7 +52283,7 @@
         "FRP" : 37.06, 
         "ACQ_DATE" : 1797798540000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52309,7 +52309,7 @@
         "FRP" : 39.01, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52335,7 +52335,7 @@
         "FRP" : 42.78, 
         "ACQ_DATE" : 1797798540000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52361,7 +52361,7 @@
         "FRP" : 13.64, 
         "ACQ_DATE" : 1797798540000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52387,7 +52387,7 @@
         "FRP" : 14.45, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52413,7 +52413,7 @@
         "FRP" : 20.98, 
         "ACQ_DATE" : 1797798540000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52439,7 +52439,7 @@
         "FRP" : 25.59, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52465,7 +52465,7 @@
         "FRP" : 19.91, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52491,7 +52491,7 @@
         "FRP" : 24.15, 
         "ACQ_DATE" : 1797798540000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52517,7 +52517,7 @@
         "FRP" : 22.68, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52543,7 +52543,7 @@
         "FRP" : 28.13, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52569,7 +52569,7 @@
         "FRP" : 37.08, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52595,7 +52595,7 @@
         "FRP" : 40.07, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52621,7 +52621,7 @@
         "FRP" : 20.77, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52647,7 +52647,7 @@
         "FRP" : 51.06, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52673,7 +52673,7 @@
         "FRP" : 159.95, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52699,7 +52699,7 @@
         "FRP" : 17.87, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52725,7 +52725,7 @@
         "FRP" : 123.96, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52751,7 +52751,7 @@
         "FRP" : 59.66, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52777,7 +52777,7 @@
         "FRP" : 17.11, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52803,7 +52803,7 @@
         "FRP" : 36.02, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52829,7 +52829,7 @@
         "FRP" : 91.42, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52855,7 +52855,7 @@
         "FRP" : 38.02, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52881,7 +52881,7 @@
         "FRP" : 15.15, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52907,7 +52907,7 @@
         "FRP" : 16.12, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52933,7 +52933,7 @@
         "FRP" : 18.8, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52959,7 +52959,7 @@
         "FRP" : 39.62, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -52985,7 +52985,7 @@
         "FRP" : 10.47, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53011,7 +53011,7 @@
         "FRP" : 8.9, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53037,7 +53037,7 @@
         "FRP" : 25.69, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53063,7 +53063,7 @@
         "FRP" : 9.18, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53089,7 +53089,7 @@
         "FRP" : 22.29, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53115,7 +53115,7 @@
         "FRP" : 13.12, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53141,7 +53141,7 @@
         "FRP" : 258.81, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53167,7 +53167,7 @@
         "FRP" : 12.32, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53193,7 +53193,7 @@
         "FRP" : 14.97, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53219,7 +53219,7 @@
         "FRP" : 9.19, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53245,7 +53245,7 @@
         "FRP" : 43.66, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53271,7 +53271,7 @@
         "FRP" : 13.37, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53297,7 +53297,7 @@
         "FRP" : 19.69, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53323,7 +53323,7 @@
         "FRP" : 13.74, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53349,7 +53349,7 @@
         "FRP" : 28.66, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53375,7 +53375,7 @@
         "FRP" : 12.38, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53401,7 +53401,7 @@
         "FRP" : 75.01, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53427,7 +53427,7 @@
         "FRP" : 9.04, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53453,7 +53453,7 @@
         "FRP" : 45.95, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53479,7 +53479,7 @@
         "FRP" : 11.97, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53505,7 +53505,7 @@
         "FRP" : 13.75, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53531,7 +53531,7 @@
         "FRP" : 24.93, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53557,7 +53557,7 @@
         "FRP" : 15.77, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53583,7 +53583,7 @@
         "FRP" : 13.02, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53609,7 +53609,7 @@
         "FRP" : 32.06, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53635,7 +53635,7 @@
         "FRP" : 126.24, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53661,7 +53661,7 @@
         "FRP" : 52.31, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53687,7 +53687,7 @@
         "FRP" : 21.63, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53713,7 +53713,7 @@
         "FRP" : 60.91, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53739,7 +53739,7 @@
         "FRP" : 16.29, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53765,7 +53765,7 @@
         "FRP" : 10.29, 
         "ACQ_DATE" : 1797798960000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53791,7 +53791,7 @@
         "FRP" : 82.25, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53817,7 +53817,7 @@
         "FRP" : 10.36, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53843,7 +53843,7 @@
         "FRP" : 25.32, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53869,7 +53869,7 @@
         "FRP" : 31.89, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53895,7 +53895,7 @@
         "FRP" : 8.17, 
         "ACQ_DATE" : 1797799080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53921,7 +53921,7 @@
         "FRP" : 17.48, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53947,7 +53947,7 @@
         "FRP" : 12.69, 
         "ACQ_DATE" : 1797799080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53973,7 +53973,7 @@
         "FRP" : 13.25, 
         "ACQ_DATE" : 1797799080000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -53999,7 +53999,7 @@
         "FRP" : 12.71, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54025,7 +54025,7 @@
         "FRP" : 15.96, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54051,7 +54051,7 @@
         "FRP" : 22.01, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54077,7 +54077,7 @@
         "FRP" : 72.76, 
         "ACQ_DATE" : 1797799200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54103,7 +54103,7 @@
         "FRP" : 53.16, 
         "ACQ_DATE" : 1797799200000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54129,7 +54129,7 @@
         "FRP" : 11.77, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54155,7 +54155,7 @@
         "FRP" : 15.96, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54181,7 +54181,7 @@
         "FRP" : 15.42, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54207,7 +54207,7 @@
         "FRP" : 15.02, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54233,7 +54233,7 @@
         "FRP" : 63.84, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54259,7 +54259,7 @@
         "FRP" : 67.71, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54285,7 +54285,7 @@
         "FRP" : 17.12, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54311,7 +54311,7 @@
         "FRP" : 16.46, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54337,7 +54337,7 @@
         "FRP" : 65.11, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54363,7 +54363,7 @@
         "FRP" : 9.95, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54389,7 +54389,7 @@
         "FRP" : 37.94, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54415,7 +54415,7 @@
         "FRP" : 15.8, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54441,7 +54441,7 @@
         "FRP" : 30.62, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54467,7 +54467,7 @@
         "FRP" : 26.71, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54493,7 +54493,7 @@
         "FRP" : 50.8, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54519,7 +54519,7 @@
         "FRP" : 28.48, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54545,7 +54545,7 @@
         "FRP" : 25.62, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54571,7 +54571,7 @@
         "FRP" : 23.07, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54597,7 +54597,7 @@
         "FRP" : 87.93, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54623,7 +54623,7 @@
         "FRP" : 24.92, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54649,7 +54649,7 @@
         "FRP" : 30.03, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54675,7 +54675,7 @@
         "FRP" : 30.38, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54701,7 +54701,7 @@
         "FRP" : 22.24, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54727,7 +54727,7 @@
         "FRP" : 68.72, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54753,7 +54753,7 @@
         "FRP" : 14.11, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54779,7 +54779,7 @@
         "FRP" : 27.97, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54805,7 +54805,7 @@
         "FRP" : 15.21, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54831,7 +54831,7 @@
         "FRP" : 18.89, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54857,7 +54857,7 @@
         "FRP" : 23.45, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54883,7 +54883,7 @@
         "FRP" : 15.08, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54909,7 +54909,7 @@
         "FRP" : 30.76, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54935,7 +54935,7 @@
         "FRP" : 90.36, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54961,7 +54961,7 @@
         "FRP" : 46.52, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -54987,7 +54987,7 @@
         "FRP" : 44.84, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55013,7 +55013,7 @@
         "FRP" : 30.58, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55039,7 +55039,7 @@
         "FRP" : 23.49, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55065,7 +55065,7 @@
         "FRP" : 32.34, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55091,7 +55091,7 @@
         "FRP" : 21.96, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55117,7 +55117,7 @@
         "FRP" : 16.79, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55143,7 +55143,7 @@
         "FRP" : 29.3, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55169,7 +55169,7 @@
         "FRP" : 11.81, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55195,7 +55195,7 @@
         "FRP" : 15.31, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55221,7 +55221,7 @@
         "FRP" : 83.15, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55247,7 +55247,7 @@
         "FRP" : 24.39, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55273,7 +55273,7 @@
         "FRP" : 41.2, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55299,7 +55299,7 @@
         "FRP" : 38.7, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55325,7 +55325,7 @@
         "FRP" : 41.07, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55351,7 +55351,7 @@
         "FRP" : 37.41, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55377,7 +55377,7 @@
         "FRP" : 29.08, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55403,7 +55403,7 @@
         "FRP" : 49.64, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }, 
@@ -55429,7 +55429,7 @@
         "FRP" : 15.89, 
         "ACQ_DATE" : 1797798780000, 
         "DAYNIGHT" : "D", 
-        "HOURS_OLD" : 6, 
+        "HOURS_OLD" : 7, 
         "DAY_OF_ACQ" : 0
       }
     }
